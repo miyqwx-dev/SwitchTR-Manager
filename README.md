@@ -63,6 +63,14 @@ Installer and updater for the Nintendo Switch Turkish System Patch
 
 ---
 
+## Ekran görüntüleri / Screenshots
+
+<p align="center">
+<img src="store/screenshots/1-home.png" width="49%"> <img src="store/screenshots/2-install.png" width="49%">
+</p>
+
+---
+
 ## Derleme / Building
 
 [devkitPro](https://devkitpro.org/wiki/Getting_Started) ile:
